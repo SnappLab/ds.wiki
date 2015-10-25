@@ -54,7 +54,7 @@ Pine: Material Tree {
 ```bash
 x: [] {8: 22}
 
-x 8 @System.print
+x 8 @Console.log
 
 # 22
 ```
@@ -67,7 +67,7 @@ Cat: {
   born @Date.isInstanceOf   || 'born' @TypeError ^
 
   meow get: {
-    `Meow! I, ${name}, was born on ${born}.` @System.print
+    `Meow! I, ${name}, was born on ${born}.` @Console.log
   }
 }
 
@@ -97,7 +97,7 @@ App: {
   }
 }
 
-{@Service get: {'wow' @System.print}} ({} App).run
+{@Service get: {'wow' @Console.log}} ({} App).run
 
 # wow
 ```
@@ -116,13 +116,13 @@ success && ( ... ) || ( ... )
 }
 
 {
-  alive @System.print
+  alive @Console.log
 }.while {
   alive
 }
 
 {
-  alive @System.print
+  alive @Console.log
 }.until {
   !alive
 }
@@ -136,7 +136,7 @@ success && ( ... ) || ( ... )
 
 ```bash
 = {
-  `event raised: ${@it}` @System.print
+  `event raised: ${@it}` @Console.log
 }
 
 = @TypeError {
