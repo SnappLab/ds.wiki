@@ -1,0 +1,1 @@
+Default Script &bull; The best programming language.
